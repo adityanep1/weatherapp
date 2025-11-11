@@ -1,0 +1,111 @@
+/* --- Container that centers the weather card --- */
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background-color: #111;
+}
+
+#root {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* --- Weather Card --- */
+.weather {
+  padding: 25px 30px;
+  border-radius: 15px;
+  background-image: linear-gradient(45deg, #2f4580, #500ae4);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  width: 320px;
+  box-sizing: border-box;
+  color: white;
+}
+
+/* --- Search Bar --- */
+.search-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #fff;
+  border-radius: 30px;
+  width: 100%;
+  max-width: 270px;
+  padding: 5px 10px;
+}
+
+.search-bar input {
+  border: none;
+  outline: none;
+  flex: 1;
+  font-size: 16px;
+  background: transparent;
+  color: #333;
+}
+
+.search-bar img {
+  width: 22px;
+  height: 22px;
+  cursor: pointer;
+}
+
+/* --- Weather Info --- */
+.weather-icon {
+  width: 140px;
+  margin-top: 10px;
+}
+
+.temperature {
+  font-size: 70px;
+  font-weight: bold;
+  line-height: 1;
+  margin: 0;
+}
+
+.location {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.weather-data {
+  width: 100%;
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  color: white;
+}
+
+.weather-data .col {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 18px;
+}
+
+.weather-data .col span {
+  display: block;
+  font-size: 14px;
+}
+
+.weather-data .col img {
+  width: 28px;
+  height: 28px;
+}
+.weather {
+  padding: 25px 30px;
+  border-radius: 15px;
+  background-image: linear-gradient(45deg, #2f4580, #500ae4);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 20px;
+  width: 320px;
+  box-sizing: border-box;
+  color: white;
+}
